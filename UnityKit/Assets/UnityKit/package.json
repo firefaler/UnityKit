@@ -1,0 +1,10 @@
+{
+  "name": "com.unitykit.core",
+  "version": "1.0.0",
+  "displayName": "UnityKit",
+  "description": "A collection of beginner-friendly tools and systems for Unity game development.",
+  "unity": "2022.3",
+  "author": {
+    "name": "UnityKit"
+  }
+}
