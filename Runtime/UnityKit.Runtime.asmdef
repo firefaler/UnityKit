@@ -1,9 +1,3 @@
 {
-  "name": "UnityKit.Runtime",
-  "includePlatforms": [
-    "Editor",
-    "Standalone",
-    "Android",
-    "iOS"
-  ]
+  "name": "UnityKit.Runtime"
 }
