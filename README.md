@@ -26,3 +26,10 @@ Beginner-friendly health system with damage, healing, invulnerability, automatic
 
 - Component: `Runtime/Health/Health.cs`
 - Generator: `Tools > UnityKit > Health System Generator`
+
+### Damage System
+Beginner-friendly damage dealer with configurable damage amount and type, collision/trigger support, damage over time, cooldowns, and tag/layer filtering.
+
+- Component: `Runtime/Damage/DamageDealer.cs`
+- Damage Types: `Runtime/Damage/DamageType.cs`
+- Generator: `Tools > UnityKit > Damage System Generator`

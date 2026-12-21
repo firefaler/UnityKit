@@ -5,6 +5,14 @@ All notable changes to UnityKit will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-12-21
+
+### Added
+- `DamageDealer` runtime component with configurable damage amount/type, 2D/3D collision & trigger support, damage over time, cooldowns, tag/layer filtering, and Unity Events
+- `DamageType` enum with Physical, Fire, Ice, Poison, Electric, Explosion, and Custom damage types
+- `DamageGenerator` Editor window under `Tools > UnityKit > Damage System Generator`
+- Standalone C# script generation for damage dealer that does not depend on UnityKit.Editor or UnityKit.Runtime
+
 ## [1.1.0] - 2026-12-21
 
 ### Added
