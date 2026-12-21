@@ -12,3 +12,17 @@ Add this repository as a Git package in Unity Package Manager, or copy it into y
 - `Editor/` contains editor-only assemblies and tools.
 - `Examples/` contains package examples.
 - `Documentation/` contains package documentation.
+
+## Modules
+
+### Movement 2D
+Beginner-friendly 2D character movement controller with horizontal movement, jumping, double jump, sprinting, dashing, ground detection, sprite flipping, and Animator integration.
+
+- Component: `Runtime/Movement/Movement2D.cs`
+- Generator: `Tools > UnityKit > 2D Movement Generator`
+
+### Health System
+Beginner-friendly health system with damage, healing, invulnerability, automatic destruction, and Unity Events.
+
+- Component: `Runtime/Health/Health.cs`
+- Generator: `Tools > UnityKit > Health System Generator`
