@@ -4,7 +4,23 @@
   "displayName": "UnityKit",
   "description": "A collection of beginner-friendly tools and systems for Unity game development.",
   "unity": "2022.3",
+  "unityRelease": "0f1",
+  "keywords": [
+    "movement",
+    "2d",
+    "generator",
+    "beginner",
+    "toolkit"
+  ],
+  "dependencies": {},
   "author": {
-    "name": "UnityKit"
+    "name": "UnityKit",
+    "email": "hello@unitykit.dev",
+    "url": "https://github.com/UnityKit/UnityKit"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/UnityKit/UnityKit.git"
   }
 }

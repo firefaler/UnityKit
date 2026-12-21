@@ -6,12 +6,4 @@
   "includePlatforms": [
     "Editor"
   ]
-}{
-  "name": "UnityKit.Editor",
-  "references": [
-    "UnityKit.Runtime"
-  ],
-  "includePlatforms": [
-    "Editor"
-  ]
 }
