@@ -296,6 +296,7 @@ namespace UnityKit.Editor.Generators
             sb.AppendLine("    }");
 
             if (_generateHealingMethod) AppendHeal(sb);
+            if (_generateDamageMethod) AppendTakeDamage(sb);
             AppendSetHealth(sb);
             AppendResetHealth(sb);
             AppendSetInvulnerable(sb);

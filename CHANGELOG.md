@@ -5,6 +5,15 @@ All notable changes to UnityKit will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.1] - 2026-12-21
+
+### Fixed
+
+- `DamageGenerator.cs`: Added missing `MenuPath` constant so the "Damage System Generator" menu item appears under `Tools > UnityKit >`
+- `HealthGenerator.cs`: `TakeDamage` method is now correctly generated when "Generate Damage Method" is enabled
+- `DamageGenerator.cs`: Generated damage dealer scripts are now genuinely standalone — they define a local `IHealth` interface instead of referencing `UnityKit.Runtime.Health.Health`
+- `Runtime/Health/README.md`: Updated to document the implemented Health component instead of stating the directory is empty
+
 ## [1.2.0] - 2026-12-21
 
 ### Added

@@ -41,6 +41,9 @@ namespace UnityKit.Editor.Generators
 
         #region Constants
 
+        private const string MenuPath = "Tools/UnityKit/Damage System Generator";
+
+        #endregion
         #region Menu Entry
 
         [MenuItem(MenuPath, priority = 120)]
@@ -427,7 +430,7 @@ namespace UnityKit.Editor.Generators
             sb.AppendLine("        if (target == null) return;");
             sb.AppendLine("        if (!CanDamageTarget(target)) return;");
             sb.AppendLine("        if (IsOnCooldown(target)) return;");
-            sb.AppendLine("        var health = target.GetComponent<Health.Health>();");
+            sb.AppendLine("        var health = target.GetComponent<IHealth>();");
             sb.AppendLine("        if (health == null) return;");
             sb.AppendLine("        DealDamage(target, health);");
             sb.AppendLine("    }");
@@ -467,7 +470,7 @@ namespace UnityKit.Editor.Generators
             sb.AppendLine("    }");
 
             sb.AppendLine();
-            sb.AppendLine("    private void DealDamage(GameObject target, Health.Health health)");
+            sb.AppendLine("    private void DealDamage(GameObject target, IHealth health)");
             sb.AppendLine("    {");
             sb.AppendLine("        health.TakeDamage(_damageAmount);");
             sb.AppendLine("    }");
@@ -486,7 +489,7 @@ namespace UnityKit.Editor.Generators
             sb.AppendLine("            }");
             sb.AppendLine("            if (!CanDamageTarget(target)) continue;");
             sb.AppendLine("            if (IsOnCooldown(target)) continue;");
-            sb.AppendLine("            var health = target.GetComponent<Health.Health>();");
+            sb.AppendLine("            var health = target.GetComponent<IHealth>();");
             sb.AppendLine("            if (health == null) continue;");
             sb.AppendLine("            DealDamage(target, health);");
             sb.AppendLine("        }");
@@ -533,12 +536,20 @@ namespace UnityKit.Editor.Generators
             sb.AppendLine("    public void DealDamageTo(GameObject target)");
             sb.AppendLine("    {");
             sb.AppendLine("        if (target == null) return;");
-            sb.AppendLine("        var health = target.GetComponent<Health.Health>();");
+            sb.AppendLine("        var health = target.GetComponent<IHealth>();");
             sb.AppendLine("        if (health != null) DealDamage(target, health);");
             sb.AppendLine("    }");
             sb.AppendLine("    public void SetDamageEnabled(bool enabled) => _enableDamage = enabled;");
             sb.AppendLine("    #endregion");
 
+            sb.AppendLine("}");
+
+            sb.AppendLine();
+            sb.AppendLine("// Interface for health components that can receive damage.");
+            sb.AppendLine("// Any component implementing this interface can be targeted by the generated damage dealer.");
+            sb.AppendLine("public interface IHealth");
+            sb.AppendLine("{");
+            sb.AppendLine("    void TakeDamage(float amount);");
             sb.AppendLine("}");
 
             return sb.ToString();
