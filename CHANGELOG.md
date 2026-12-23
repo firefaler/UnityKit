@@ -5,6 +5,15 @@ All notable changes to UnityKit will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.1] - 2026-12-23
+
+### Added
+
+- `SaveSystemGenerator` Editor window under `Tools > UnityKit > Save System Generator`
+- Generated Save Manager scripts that wrap `UnityKit.Runtime.Saving.SaveSystem`
+- Configurable generated methods: Save, Load, Exists, Delete, Reset
+- Optional "Save on Application Quit" handler in generated scripts
+
 ## [1.3.0] - 2026-12-23
 
 ### Added
