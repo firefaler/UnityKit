@@ -2,6 +2,7 @@ using System.IO;
 using System.Text;
 using UnityEditor;
 using UnityEngine;
+using UnityKit.Runtime.Damage;
 
 namespace UnityKit.Editor.Generators
 {
