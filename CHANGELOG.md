@@ -5,6 +5,19 @@ All notable changes to UnityKit will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.0] - 2026-12-23
+
+### Added
+
+- `SaveSystem` runtime component under `Runtime/Saving/SaveSystem.cs`
+- JSON-based save/load with multiple independent save slots
+- Versioned save format (`SaveEnvelope`) with data type tracking
+- Safe file handling via atomic writes (temp file + move)
+- Slot name validation to prevent path traversal
+- Protection against missing, invalid, or corrupted save files
+- `SaveSystem.Save<T>`, `SaveSystem.Load<T>`, `SaveSystem.Exists`, `SaveSystem.Delete`
+- `Runtime/Saving/README.md` with usage guide and API reference
+
 ## [1.2.1] - 2026-12-21
 
 ### Fixed
