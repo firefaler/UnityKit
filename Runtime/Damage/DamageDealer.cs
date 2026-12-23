@@ -248,7 +248,7 @@ namespace UnityKit.Runtime.Damage
                 }
             }
         }
-
+    #endregion
         #region Damage Logic
 
         private void TryDamageTarget(GameObject target)
@@ -407,7 +407,7 @@ namespace UnityKit.Runtime.Damage
                 }
             }
         }
-
+#endregion
         #region Public API
 
         /// <summary>
